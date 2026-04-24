@@ -15,7 +15,7 @@ build/
 .firebase/
 
 # Ignore the nested repository folder that caused the previous fatal error
-cassie/
+
 
 # Editor directories and files
 .vscode/*
