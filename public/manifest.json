@@ -1,0 +1,16 @@
+{
+  "name": "GLORY'S FOOD HUB",
+  "short_name": "GLORY'S FOOD HUB",
+  "description": "POS System for GLORY'S FOOD HUB",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF7F27",
+  "icons": [
+    {
+      "src": "/hamburger.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
